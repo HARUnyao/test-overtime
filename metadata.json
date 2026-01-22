@@ -1,0 +1,7 @@
+{
+  "name": "残業管理アプリ　テスト",
+  "description": "A sophisticated overtime tracking and management system with AI-powered work-life balance insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
